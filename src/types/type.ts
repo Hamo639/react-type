@@ -1,0 +1,1 @@
+export type Productnameedit='title'|'description'|'imageURL'|'price'
